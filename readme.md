@@ -279,7 +279,7 @@ pdre-calculator/
 ├── Dockerfile
 ├── docker-compose.yml
 └── manage.py
-```text
+```
 Принципы организации бизнес-логики
 
 * Views отвечают за HTTP-запросы и взаимодействие с пользователем.
