@@ -300,7 +300,7 @@ Calculation Engine не должен импортировать Django-моде�
 Основная модель данных строится вокруг национальных парков, туристических объектов и расчётов.
 
 ER-диаграмма
-
+```mermaid
 erDiagram
     USERS {
         uuid id PK
@@ -381,7 +381,7 @@ erDiagram
     CALCULATIONS ||--o{ CALCULATION_INPUTS : contains
     CALCULATIONS ||--o{ CALCULATION_COEFFICIENTS : contains
     CALCULATIONS ||--o{ CALCULATION_RESULTS : contains
-
+```
 Описание таблиц
 
 Таблица	Назначение
